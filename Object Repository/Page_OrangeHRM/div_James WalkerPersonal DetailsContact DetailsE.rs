@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_James WalkerPersonal DetailsContact DetailsE</name>
+   <tag></tag>
+   <elementGuidId>b02f5a5d-8355-499b-be8f-8d246bcd23ef</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-background-container ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.orangehrm-background-container</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.orangehrm-background-container</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>123f83a2-f21a-4e1f-ba3d-91972f7c3caa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-background-container</value>
+      <webElementGuid>8e51a040-1450-4002-a6da-e1e64923886b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>James WalkerPersonal DetailsContact DetailsEmergency ContactsDependentsImmigrationJobSalaryReport-toQualificationsMembershipsPersonal DetailsEmployee Full NameEmployee IdOther IdDriver License NumberLicense Expiry DateNationality-- Select --Marital Status-- Select --Date of BirthGenderMaleFemale * Required Save Custom FieldsBlood Type-- Select --Test_Field Save Attachments Add No Records FoundFile NameDescriptionSizeTypeDate AddedAdded ByActions</value>
+      <webElementGuid>5fd912a6-9877-45c3-bef3-1fb2f84d2f19</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-961d3054e547dfd0ca62599ffc743901</value>
+      <webElementGuid>2ca6932b-65d2-4cb0-a3aa-9750d297ba30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-background-container ')]</value>
+      <webElementGuid>06cc6360-2695-4009-8481-b5ac125da6a4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' orangehrm-background-container ')]</value>
+      <webElementGuid>213ff68d-e456-4f6c-ba60-88dfe9911b1e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'James WalkerPersonal DetailsContact DetailsEmergency ContactsDependentsImmigrationJobSalaryReport-toQualificationsMembershipsPersonal DetailsEmployee Full NameEmployee IdOther IdDriver License NumberLicense Expiry DateNationality-- Select --Marital Status-- Select --Date of BirthGenderMaleFemale * Required Save Custom FieldsBlood Type-- Select --Test_Field Save Attachments Add No Records FoundFile NameDescriptionSizeTypeDate AddedAdded ByActions' or . = 'James WalkerPersonal DetailsContact DetailsEmergency ContactsDependentsImmigrationJobSalaryReport-toQualificationsMembershipsPersonal DetailsEmployee Full NameEmployee IdOther IdDriver License NumberLicense Expiry DateNationality-- Select --Marital Status-- Select --Date of BirthGenderMaleFemale * Required Save Custom FieldsBlood Type-- Select --Test_Field Save Attachments Add No Records FoundFile NameDescriptionSizeTypeDate AddedAdded ByActions')]</value>
+      <webElementGuid>42a186fb-2c5b-46fb-81c0-dc593de70875</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

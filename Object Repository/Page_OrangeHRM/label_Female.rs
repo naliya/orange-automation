@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Female</name>
+   <tag></tag>
+   <elementGuidId>3d6ee7ae-5958-4094-a533-d64e36a5c8af</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-input-field-bottom-space ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-input-group ') and (@data-v-6653c066 = '') and (position() = 2)]//label[@data-v-7ef819fd = '']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.oxd-input-field-bottom-space.oxd-input-group[data-v-6653c066=&quot;&quot;]:nth-child(2) label[data-v-7ef819fd=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Female&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>f7fbe8e6-bc9e-4fa2-8c99-995d6a0c6f23</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Female</value>
+      <webElementGuid>5ea19b74-fa0e-49fa-8b8c-1bf1f355cf0a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2a9fcf52517d1fa53cd739f13f6f9eac</value>
+      <webElementGuid>a09b9914-b8ae-497f-a7ae-da754ac207f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-input-field-bottom-space ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-input-group ') and (@data-v-6653c066 = '') and (position() = 2)]//label[@data-v-7ef819fd = '']</value>
+      <webElementGuid>624657c9-bd78-41bf-a1f8-0dd0b17218d9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' oxd-input-field-bottom-space ') and contains(concat(' ', normalize-space(@class), ' '), ' oxd-input-group ') and (@data-v-6653c066 = '') and (position() = 2)]//label[@data-v-7ef819fd = '']</value>
+      <webElementGuid>e4712aca-dda8-4e53-8fb3-a2a87fca1457</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'Female' or . = 'Female')]</value>
+      <webElementGuid>bf2463e3-8bac-4400-9b12-b1dc947ca6dc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

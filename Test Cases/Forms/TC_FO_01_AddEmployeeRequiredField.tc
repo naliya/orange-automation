@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_FO_01_AddEmployeeRequiredField</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fdc28e7c-4341-4e24-8d7f-19111134dbf1</testCaseGuid>
+</TestCaseEntity>
